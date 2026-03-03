@@ -1,0 +1,137 @@
+/* ===== ROYAL LUXURY THEME ===== */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #14001f, #2b004d, #4b0082);
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= LOGIN PAGE ================= */
+
+.login-container {
+  width: 270px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 18px;
+  font-size: 20px;
+  color: #ffd700;
+  font-weight: bold;
+}
+
+/* Small Inputs */
+.login-container .form-control {
+  height: 34px;
+  font-size: 13px;
+  padding: 6px 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Login Button */
+.login-container .btn {
+  height: 36px;
+  font-size: 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  background: linear-gradient(45deg, #8e2de2, #4a00e0);
+  border: none;
+  transition: 0.3s ease;
+}
+
+.login-container .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(142, 45, 226, 0.7);
+}
+
+/* ================= DASHBOARD ================= */
+
+.dashboard {
+  width: 90%;
+  padding: 40px;
+  text-align: center;
+}
+
+.dashboard h2 {
+  color: #ffd700;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Weather Box */
+.weather-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  width: 350px;
+  margin: 20px auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* ================= PRODUCT GRID ================= */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.product-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 18px;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  transition: 0.4s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 15px 40px rgba(255, 215, 0, 0.5);
+}
+
+.product-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.product-card h4 {
+  margin-top: 12px;
+  font-size: 16px;
+  color: #ffd700;
+}
+
+/* ================= LOGOUT BUTTON ================= */
+
+.btn-danger {
+  margin-top: 20px;
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  border: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn-danger:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(255, 75, 43, 0.7);
+}
